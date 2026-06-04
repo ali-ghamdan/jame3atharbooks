@@ -1,24 +1,20 @@
-import { DarkTheme, DefaultTheme, ThemeProvider } from '@react-navigation/native';
-import { Stack } from 'expo-router';
-import { StatusBar } from 'expo-status-bar';
-import 'react-native-reanimated';
+import { BreadcrumbProvider } from "@/components/breadcrumbs";
+import { DirectionProvider } from "@/components/ui/direction-provider";
+import { ThemeProvider } from "@/components/ui/theme-provider";
+import { Stack } from "expo-router";
+import { I18nManager } from "react-native";
+import "../global.css";
 
-import { useColorScheme } from '@/hooks/use-color-scheme';
-
-export const unstable_settings = {
-  anchor: '(tabs)',
-};
+I18nManager.forceRTL(true);
 
 export default function RootLayout() {
-  const colorScheme = useColorScheme();
-
   return (
-    <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
-      <Stack>
-        <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
-        <Stack.Screen name="modal" options={{ presentation: 'modal', title: 'Modal' }} />
-      </Stack>
-      <StatusBar style="auto" />
-    </ThemeProvider>
+    <BreadcrumbProvider>
+      <ThemeProvider defaultTheme="system">
+        <DirectionProvider defaultDirection="rtl">
+          <Stack screenOptions={{ headerShown: false }} />
+        </DirectionProvider>
+      </ThemeProvider>
+    </BreadcrumbProvider>
   );
 }

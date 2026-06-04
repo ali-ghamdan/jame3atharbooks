@@ -1,0 +1,109 @@
+{
+  "componentsDir": "components/ui",
+  "utilPath": "lib/utils.ts",
+  "theme": "default",
+  "style": "nativewind",
+  "tsx": true,
+  "installed": {
+    "direction-provider": {
+      "version": "0.2.27",
+      "hash": "32224a9c",
+      "addedAt": "2026-05-13T08:46:43.502Z"
+    },
+    "card": {
+      "version": "0.2.27",
+      "hash": "01af7b1d",
+      "addedAt": "2026-05-13T08:46:43.502Z"
+    },
+    "text": {
+      "version": "0.2.27",
+      "hash": "e1729b9b",
+      "addedAt": "2026-05-13T08:46:43.502Z"
+    },
+    "image": {
+      "version": "0.2.27",
+      "hash": "cf367c41",
+      "addedAt": "2026-05-13T08:46:43.502Z"
+    },
+    "input": {
+      "version": "0.2.27",
+      "hash": "a6abd614",
+      "addedAt": "2026-05-13T08:46:43.503Z"
+    },
+    "theme-provider": {
+      "version": "0.2.27",
+      "hash": "56008849",
+      "addedAt": "2026-05-13T08:46:43.503Z"
+    },
+    "tabs": {
+      "version": "0.2.27",
+      "hash": "63595405",
+      "addedAt": "2026-05-13T17:49:41.927Z"
+    },
+    "button": {
+      "version": "0.2.27",
+      "hash": "a949db07",
+      "addedAt": "2026-05-13T18:50:19.202Z"
+    },
+    "separator": {
+      "version": "0.3.0",
+      "hash": "288090ab",
+      "addedAt": "2026-05-25T12:05:02.557Z"
+    },
+    "safe-area": {
+      "version": "0.3.0",
+      "hash": "76c50662",
+      "addedAt": "2026-05-25T12:08:40.655Z"
+    },
+    "tab-bar": {
+      "version": "0.3.0",
+      "hash": "552d2ae3",
+      "addedAt": "2026-05-25T12:08:40.656Z"
+    },
+    "badge": {
+      "version": "0.3.0",
+      "hash": "3d0961be",
+      "addedAt": "2026-05-25T12:08:40.656Z"
+    },
+    "skeleton": {
+      "version": "0.3.0",
+      "hash": "800f8b00",
+      "addedAt": "2026-05-25T15:05:50.627Z"
+    },
+    "dialog": {
+      "version": "0.3.0",
+      "hash": "d0456a2d",
+      "addedAt": "2026-05-26T08:48:12.031Z"
+    },
+    "progress": {
+      "version": "0.3.0",
+      "hash": "c0ec12f4",
+      "addedAt": "2026-05-30T08:26:36.076Z"
+    },
+    "header": {
+      "version": "0.3.0",
+      "hash": "3d9270e9",
+      "addedAt": "2026-05-30T08:26:36.076Z"
+    },
+    "bottom-sheet": {
+      "version": "0.3.0",
+      "hash": "250cdfc7",
+      "addedAt": "2026-05-30T08:26:36.077Z"
+    },
+    "empty-state": {
+      "version": "0.3.0",
+      "hash": "2a265a86",
+      "addedAt": "2026-05-30T09:12:11.678Z"
+    },
+    "chip": {
+      "version": "0.3.0",
+      "hash": "3f1f28c7",
+      "addedAt": "2026-05-30T09:12:11.678Z"
+    },
+    "search-bar": {
+      "version": "0.3.0",
+      "hash": "bff4fc87",
+      "addedAt": "2026-05-30T09:12:11.679Z"
+    }
+  }
+}
